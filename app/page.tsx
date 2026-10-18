@@ -39,9 +39,9 @@ export default function Personal() {
       >
         <div className="flex-1">
           <p className="text-zinc-600 dark:text-zinc-400">
-            I'm a high school student and developer primarily working within the
-            Swift ecosystem. Building slick software—without the bugs.
-            Hopefully. Currently developing SuperCorners and MenuScores.
+            High school student and developer building slick software—without
+            the bugs. Hopefully. Currently interning at AngelTrade while
+            developing SuperCorners and MenuScores.
           </p>
         </div>
       </motion.section>
@@ -50,7 +50,7 @@ export default function Personal() {
         variants={VARIANTS_SECTION}
         transition={TRANSITION_SECTION}
       >
-        <h3 className="mb-5 text-lg font-medium">Selected Projects</h3>
+        <h3 className="mb-5 text-lg font-medium">Projects</h3>
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-1">
           {PROJECTS.map((project) => (
             <div key={project.name} className="space-y-2">
