@@ -37,7 +37,7 @@ export default function Personal() {
         variants={VARIANTS_SECTION}
         transition={TRANSITION_SECTION}
       >
-        <div className="flex-1">
+        <div className="mb--5 flex-1">
           <p className="text-zinc-600 dark:text-zinc-400">
             High school student and developer building slick software—without
             the bugs. Hopefully. Currently interning at AngelTrade while
